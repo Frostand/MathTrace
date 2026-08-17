@@ -12,7 +12,7 @@ Use `gpt-5.6-sol` at max reasoning for planning, architecture, product/design de
 - `app/lib/diagnostic.ts` contains source metadata and grading only. Do not bundle contest problem statements or solutions.
 - `app/lib/persistence.ts` owns IndexedDB and validated JSON import/export. Do not add credentials or remote persistence to browser code.
 - `app/lib/seed.ts` must remain neutral fictional sample data and should not include personal names, schedules, identifiers, or private URLs.
-- `app/globals.css` is the visual system: one familiar sans, one mono for data, ink/paper/deep-green palette, compact hierarchy, standard controls, and roughly 8px radii.
+- `app/globals.css` is the visual system: one familiar sans, one mono for data, neutral surfaces, a single blue action color, readable hierarchy, standard controls, and roughly 8px radii.
 
 ## Commands
 

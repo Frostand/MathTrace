@@ -1,6 +1,8 @@
 # MathTrace
 
-MathTrace is a local-first adaptive mathematics practice instrument. It turns a time budget, curriculum sequence, attempt history, delayed redos, and skill evidence into a focused study trace. The interface is intentionally compact and academic: familiar controls, restrained ink/paper/deep-green colors, and no account or provider setup.
+MathTrace is a local-first adaptive mathematics practice instrument. It turns a time budget, curriculum sequence, attempt history, delayed redos, and skill evidence into a focused study trace. The interface is intentionally direct and familiar: readable type, standard controls, neutral surfaces, one blue action color, and no account or provider setup.
+
+This repository is the standalone GitHub edition. It has no ChatGPT Sites configuration or deployment coupling; changes here do not alter or redeploy any separately hosted MathTrace site.
 
 The repository ships with neutral fictional sample data. Contest and curriculum entries contain metadata and links only; problem statements and solution text remain on their public source sites.
 
